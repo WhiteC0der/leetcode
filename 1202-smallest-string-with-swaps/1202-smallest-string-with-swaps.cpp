@@ -30,11 +30,13 @@ public:
         for(int i=0;i<n;i++){
             par[i]=i;
         }
+
         for(int i=0;i<pairs.size();i++){
             Union(pairs[i][0],pairs[i][1]);
         }
+
         for(int i=0;i<n;i++){
-            mpp[find(par[i])].push_back(s[i]);
+            mpp[find(i)].push_back(s[i]);
         }
         
         for(auto& [key,value] :  mpp){
@@ -42,8 +44,8 @@ public:
         }
 
         for(int i=n-1;i>=0;i--){
-            s[i] = mpp[find(par[i])].back();
-            mpp[find(par[i])].pop_back();
+            s[i] = mpp[find(i)].back();
+            mpp[find(i)].pop_back();
         }
 
         return s;
