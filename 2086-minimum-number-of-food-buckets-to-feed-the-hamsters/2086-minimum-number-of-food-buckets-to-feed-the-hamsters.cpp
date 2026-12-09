@@ -1,9 +1,10 @@
 class Solution {
 public:
     int dp[100001];
+    int n;
     int solve(int i,string& hamsters){
-        if(i>=hamsters.size()) return 0;
-        if((hamsters[i] == '.') || (hamsters[i] == 'F') || (i-1>=0 && hamsters[i-1] == 'F') || (i+1<hamsters.size()&&hamsters[i+1] == 'F')){
+        if(i>=n) return 0;
+        if((hamsters[i] == '.') || (hamsters[i] == 'F') || (i-1>=0 && hamsters[i-1] == 'F') || (i+1<n&&hamsters[i+1] == 'F')){
             return solve(i+1,hamsters);
         }
         if(dp[i]!=100001) return dp[i];
@@ -14,7 +15,7 @@ public:
             hamsters[i-1]='.';
         }
         int right = 100001;
-        if(i+1<hamsters.size() && hamsters[i+1]=='.'){
+        if(i+1<n && hamsters[i+1]=='.'){
             hamsters[i+1]='F';
             right = 1 + solve(i+1,hamsters);
             hamsters[i+1]='.';
@@ -28,7 +29,8 @@ public:
     }
     int minimumBuckets(string hamsters) {
         // . H . H . .
-        for(int i=0;i<hamsters.size();i++){
+        n=hamsters.size();
+        for(int i=0;i<n;i++){
             dp[i]=100001;
         } 
         int ans = solve(0,hamsters);
