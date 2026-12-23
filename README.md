@@ -337,6 +337,7 @@
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/WhiteC0der/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/WhiteC0der/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/WhiteC0der/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2262-total-appeal-of-a-string](https://github.com/WhiteC0der/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2409-count-days-spent-together](https://github.com/WhiteC0der/leetcode/tree/master/2409-count-days-spent-together) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/WhiteC0der/leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/WhiteC0der/leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -377,6 +378,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/WhiteC0der/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/WhiteC0der/leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/WhiteC0der/leetcode/tree/master/2196-create-binary-tree-from-descriptions) |
+| [2262-total-appeal-of-a-string](https://github.com/WhiteC0der/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [2540-minimum-common-value](https://github.com/WhiteC0der/leetcode/tree/master/2540-minimum-common-value) |
 | [2653-sliding-subarray-beauty](https://github.com/WhiteC0der/leetcode/tree/master/2653-sliding-subarray-beauty) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/WhiteC0der/leetcode/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
@@ -531,6 +533,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/WhiteC0der/leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/WhiteC0der/leetcode/tree/master/1911-maximum-alternating-subsequence-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/WhiteC0der/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2262-total-appeal-of-a-string](https://github.com/WhiteC0der/leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/WhiteC0der/leetcode/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/WhiteC0der/leetcode/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/WhiteC0der/leetcode/tree/master/3882-minimum-xor-path-in-a-grid) |
