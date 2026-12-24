@@ -201,6 +201,7 @@
 | [0013-roman-to-integer](https://github.com/WhiteC0der/leetcode/tree/master/0013-roman-to-integer) |
 | [0062-unique-paths](https://github.com/WhiteC0der/leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/WhiteC0der/leetcode/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/WhiteC0der/leetcode/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/WhiteC0der/leetcode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/WhiteC0der/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/WhiteC0der/leetcode/tree/master/0836-rectangle-overlap) |
@@ -751,4 +752,8 @@
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/WhiteC0der/leetcode/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/WhiteC0der/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
