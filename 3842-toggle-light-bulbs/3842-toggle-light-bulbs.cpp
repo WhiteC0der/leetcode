@@ -1,17 +1,13 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        set<int> st;
-        for(auto& bulb: bulbs){
-            if(st.count(bulb)){
-                st.erase(bulb);
-            }else{
-                st.insert(bulb);
-            }
-        }
         vector<int> ans;
-        for(auto& s: st){
-            ans.push_back(s);
+        vector<int> temp(101,0);
+        for(int i=0;i<bulbs.size();i++){
+            temp[bulbs[i]]++;
+        }
+        for(int i=1;i<=100;i++){
+            if(temp[i]%2==1) ans.push_back(i);
         }
 
         return ans;
